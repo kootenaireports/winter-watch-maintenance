@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Scheduled Repairs &amp; Updates | Winter Watch</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f5f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    main {
+      width: min(100%, 680px);
+      padding: clamp(24px, 6vw, 48px);
+      background: #fff;
+      border: 1px solid #e3e8f0;
+      border-radius: 16px;
+      box-shadow: 0 12px 36px rgb(23 32 51 / 8%);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #53627a;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 5vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 24px 0;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #fff4d6;
+      color: #795300;
+      font-size: 0.9rem;
+      font-weight: 650;
+    }
+
+    .status::before {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #d89600;
+      content: "";
+    }
+
+    .schedule {
+      margin: 0;
+      padding: 18px 20px;
+      border-left: 3px solid #4f6bed;
+      background: #f6f8ff;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .schedule strong,
+    .schedule span {
+      display: block;
+    }
+
+    .schedule strong {
+      margin-bottom: 4px;
+      font-size: 1.1rem;
+    }
+
+    .schedule span {
+      color: #53627a;
+    }
+
+    .details {
+      margin: 24px 0 0;
+      color: #39465b;
+      line-height: 1.7;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 22px;
+      color: #39465b;
+      line-height: 1.8;
+    }
+
+    .return-note {
+      margin: 24px 0 0;
+      padding-top: 20px;
+      border-top: 1px solid #e8ecf2;
+      color: #53627a;
+      line-height: 1.6;
+    }
+
+    .return-note strong {
+      color: #172033;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Winter Watch · Service announcement</p>
+    <h1>Scheduled Repairs &amp; Updates</h1>
+    <p class="status">Scheduled maintenance</p>
+
+    <p class="schedule">
+      <strong>December 21, 2026</strong>
+      <span>9:00 PM–10:00 PM Pacific Time (PT)</span>
+    </p>
+
+    <p class="details">
+      Winter Watch will be unavailable during this scheduled maintenance window
+      while we complete important service improvements.
+    </p>
+
+    <h2>What we're working on</h2>
+    <ul>
+      <li>System repairs and updates to our API servers</li>
+      <li>API bug fixes, followed by testing and a full walkthrough</li>
+      <li>Adding an analytics system</li>
+    </ul>
+
+    <p class="return-note">
+      <strong>Service is expected to return to normal at 10:00 PM PT.</strong>
+      Thank you for your patience while we make these improvements.
+    </p>
+  </main>
+</body>
+</html>
